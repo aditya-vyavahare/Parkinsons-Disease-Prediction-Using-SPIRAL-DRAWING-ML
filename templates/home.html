@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NeuroScan | Parkinson's Spiral Analysis</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <div class="logo">
+            NeuroScan
+        </div>
+
+        <div class="nav-title">
+            Parkinson's Spiral Analysis
+        </div>
+
+    </header>
+
+
+    <!-- Main Homepage -->
+    <main class="home-container">
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="badge">
+                    AI-Based Handwriting Analysis
+                </div>
+
+                <h1>
+                    Parkinson's<br>
+                    <span>Spiral Analysis</span>
+                </h1>
+
+                <p>
+                    An AI-based system that analyzes spiral handwriting
+                    patterns using image processing and machine learning
+                    techniques.
+                </p>
+
+                <a href="/analyze" class="analyze-button">
+                    Analyze a Spiral
+                    <span>→</span>
+                </a>
+
+            </div>
+
+
+            <!-- Spiral Visual -->
+            <div class="hero-visual">
+
+                <div class="spiral-card">
+
+                    <svg viewBox="0 0 400 400" class="spiral">
+
+                        <path
+                            d="M200 200
+                            C200 170 230 170 240 200
+                            C250 235 215 255 180 245
+                            C135 232 130 175 165 140
+                            C215 90 300 115 320 175
+                            C345 250 285 325 205 330
+                            C105 337 45 255 70 170
+                            C95 80 195 35 285 75"
+                        />
+
+                    </svg>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Project Overview -->
+        <section class="overview">
+
+            <div class="section-label">
+                PROJECT OVERVIEW
+            </div>
+
+            <h2>
+                Understanding Spiral<br>
+                Handwriting Patterns
+            </h2>
+
+            <p>
+                This project investigates whether spiral handwriting images
+                can be classified into Healthy and Parkinson's classes using
+                machine learning and deep learning approaches.
+            </p>
+
+
+            <div class="overview-cards">
+
+                <div class="overview-card">
+
+                    <div class="card-number">
+                        01
+                    </div>
+
+                    <h3>
+                        Image Processing
+                    </h3>
+
+                    <p>
+                        Spiral drawings are converted to grayscale,
+                        resized and normalized before analysis.
+                    </p>
+
+                </div>
+
+
+                <div class="overview-card">
+
+                    <div class="card-number">
+                        02
+                    </div>
+
+                    <h3>
+                        Feature Extraction
+                    </h3>
+
+                    <p>
+                        HOG features are extracted to represent
+                        important edge and directional patterns.
+                    </p>
+
+                </div>
+
+
+                <div class="overview-card">
+
+                    <div class="card-number">
+                        03
+                    </div>
+
+                    <h3>
+                        Machine Learning
+                    </h3>
+
+                    <p>
+                        An SVM classifier analyzes the extracted
+                        features and produces the final classification.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Project Information -->
+        <section class="stats-section">
+
+            <div class="stat">
+
+                <strong>
+                    368
+                </strong>
+
+                <span>
+                    Spiral Images
+                </span>
+
+            </div>
+
+
+            <div class="stat">
+
+                <strong>
+                    92
+                </strong>
+
+                <span>
+                    Individuals
+                </span>
+
+            </div>
+
+
+            <div class="stat">
+
+                <strong>
+                    HOG + SVM
+                </strong>
+
+                <span>
+                    Classification Model
+                </span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        Parkinson's Spiral Analysis • Machine Learning Project
+    </footer>
+
+
+</body>
+
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NeuroScan | Spiral Analysis</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="navbar">
+
+        <a href="/" class="logo">
+            NeuroScan
+        </a>
+
+        <a href="/" class="back-home">
+            ← Back to Home
+        </a>
+
+    </header>
+
+
+    <!-- Main -->
+    <main class="analysis-page">
+
+        <!-- Page Introduction -->
+        <section class="analysis-intro">
+
+            <div class="section-label">
+                SPIRAL ANALYSIS
+            </div>
+
+            <h1>
+                Analyze Your<br>
+                <span>Spiral Drawing</span>
+            </h1>
+
+            <p>
+                Upload a spiral drawing and let the system analyze
+                its handwriting patterns using machine learning.
+            </p>
+
+        </section>
+
+
+        <!-- Analysis Area -->
+        <section class="analysis-card">
+
+            <!-- Upload -->
+            <div class="upload-section">
+
+                <h2>Upload Spiral Drawing</h2>
+
+                <p class="description">
+                    Upload a clear spiral drawing image to begin the analysis.
+                </p>
+
+
+                <div class="upload-box" id="uploadBox">
+
+                    <div class="upload-icon">
+                        ↑
+                    </div>
+
+                    <h3>Drop your image here</h3>
+
+                    <p>or click to browse</p>
+
+                    <span class="file-types">
+                        JPG, JPEG, PNG
+                    </span>
+
+                    <input
+                        type="file"
+                        id="imageInput"
+                        accept="image/png, image/jpeg, image/jpg"
+                        hidden
+                    >
+
+                </div>
+
+
+                <!-- Preview -->
+                <div class="preview-container" id="previewContainer">
+
+                    <h3>Selected Image</h3>
+
+                    <img
+                        id="previewImage"
+                        src=""
+                        alt="Spiral preview"
+                    >
+
+                </div>
+
+
+                <!-- Analyze -->
+                <button id="analyzeButton" class="analyze-button">
+                    Analyze Spiral
+                    <span>→</span>
+                </button>
+
+            </div>
+
+
+            <!-- Result -->
+            <div class="result-section">
+
+                <div class="result-header">
+
+                    <h2>Analysis Result</h2>
+
+                    <span id="status" class="status">
+                        Waiting
+                    </span>
+
+                </div>
+
+
+                <div id="resultBox" class="result-box">
+
+                    <div class="result-placeholder">
+
+                        <div class="result-icon">
+                            ✦
+                        </div>
+
+                        <h3>No analysis yet</h3>
+
+                        <p>
+                            Upload a spiral drawing and click
+                            <b>Analyze Spiral</b>.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Project Overview -->
+        <section class="analysis-overview">
+
+            <div class="section-label">
+                PROJECT OVERVIEW
+            </div>
+
+            <h2>
+                Understanding Spiral<br>
+                Handwriting Patterns
+            </h2>
+
+            <p>
+                This project investigates whether spiral handwriting
+                images can be classified into Healthy and Parkinson's
+                classes using machine learning and deep learning
+                approaches.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        Parkinson's Spiral Analysis • Machine Learning Project
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
